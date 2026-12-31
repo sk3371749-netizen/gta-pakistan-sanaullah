@@ -1,0 +1,14 @@
+body{margin:0;overflow:hidden;font:14px system-ui,sans-serif;color:#fff;touch-action:none;user-select:none}
+canvas{display:block}button{font:inherit;color:#fff;background:#0b3d2ecc;border:1px solid #f2a900;border-radius:6px;padding:10px 14px}
+#hud div,#mini{position:fixed}#stats{left:8px;top:8px;background:#06231bcc;padding:8px;border-radius:6px;white-space:pre}
+#mission{left:50%;top:8px;transform:translateX(-50%);max-width:36vw;text-align:center;text-shadow:0 1px 3px #000}
+#mini{right:8px;top:8px;border:2px solid #f2a900;border-radius:50%}
+#prompt,#toast{left:50%;transform:translateX(-50%);text-align:center;text-shadow:0 1px 4px #000}#prompt{bottom:30%}#toast{top:25%;color:#ffd45c;font-size:18px}
+#pause{position:fixed;right:8px;top:150px}
+#menu{position:fixed;inset:0;background:#041a14ee;overflow:auto;padding:20px;text-align:center;z-index:5;touch-action:pan-y}
+#menu h1{color:#f2a900;font:bold 30px Georgia,serif;border-bottom:6px double #c8332b;display:inline-block}
+#menu p{white-space:pre-line}#menu button{display:block;margin:8px auto;min-width:240px}
+#touch{display:none}@media(pointer:coarse){#touch{display:block}}
+#stick{position:fixed;left:20px;bottom:20px;width:120px;height:120px;border-radius:50%;background:#fff3}
+#stick i{position:absolute;left:40px;top:40px;width:40px;height:40px;border-radius:50%;background:#f2a900}
+#btns{position:fixed;right:8px;bottom:8px;width:250px;display:flex;flex-wrap:wrap-reverse;justify-content:flex-end;gap:6px}
